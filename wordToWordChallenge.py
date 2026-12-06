@@ -3,7 +3,7 @@ import random
 
 # creating the list of possible words:
 possibleWords = []
-inputFile = open("/Users/aubrin/PythonProjects/CS_303E/wordlist", "r")
+inputFile = open("wordlist", "r")
 line = inputFile.readline().strip()
 while line:
     if len(line) == 4:
